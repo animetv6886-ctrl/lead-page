@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>100 Thói Quen Tiết Kiệm Hiệu Quả — Ebook Miễn Phí</title>
+  <meta name="description" content="Nhận miễn phí ebook 100 Thói Quen Tiết Kiệm Hiệu Quả từ chuyên gia 7 năm ngân hàng Vietcombank." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --blue: #1a6ef5;
+      --blue-dark: #1459cc;
+      --gold: #f0c060;
+      --navy: #0f2340;
+      --green: #16a34a;
+      --green-bg: #dcfce7;
+      --text: #1a1a1a;
+      --text-sub: #4b5563;
+      --text-muted: #9ca3af;
+      --border: #e5e7eb;
+      --bg: #f9fafb;
+      --white: #ffffff;
+      --radius: 12px;
+    }
+
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    /* HEADER */
+    .header {
+      text-align: center;
+      padding: 1.25rem 1rem 0;
+      font-size: 12px;
+      color: var(--text-muted);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    /* MAIN CONTAINER */
+    .container {
+      max-width: 560px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 3rem;
+    }
+
+    /* BADGE */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--green-bg);
+      color: var(--green);
+      font-size: 13px;
+      font-weight: 500;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 1.25rem;
+    }
+    .badge svg { flex-shrink: 0; }
+    .center { text-align: center; }
+
+    /* HEADLINE */
+    h1 {
+      font-size: clamp(24px, 5vw, 32px);
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.25;
+      text-align: center;
+      margin-bottom: 0.75rem;
+    }
+    h1 span { color: var(--blue); }
+
+    .subheadline {
+      font-size: 15px;
+      color: var(--text-sub);
+      text-align: center;
+      line-height: 1.65;
+      margin-bottom: 2rem;
+    }
+
+    /* BOOK COVER */
+    .book-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 1.75rem;
+    }
+    .book {
+      width: 170px;
+      height: 230px;
+      background: var(--navy);
+      border-radius: 4px 10px 10px 4px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 16px 16px;
+      box-shadow: 5px 5px 0 #061020, 7px 7px 0 #020e1a;
+    }
+    .book-spine {
+      position: absolute;
+      left: 0; top: 0; bottom: 0;
+      width: 10px;
+      background: #061020;
+      border-radius: 4px 0 0 4px;
+    }
+    .book-accent {
+      width: 90%;
+      height: 2px;
+      background: var(--gold);
+      border-radius: 2px;
+      margin-bottom: 12px;
+    }
+    .book-icon {
+      font-size: 30px;
+      margin-bottom: 8px;
+    }
+    .book-number {
+      font-size: 48px;
+      font-weight: 700;
+      color: var(--gold);
+      line-height: 1;
+    }
+    .book-title {
+      font-size: 12px;
+      font-weight: 600;
+      color: #ffffff;
+      text-align: center;
+      line-height: 1.4;
+      margin-top: 6px;
+      letter-spacing: 0.3px;
+    }
+    .book-author {
+      font-size: 9px;
+      color: #7090a8;
+      text-align: center;
+      margin-top: 10px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+    .book-accent-bottom {
+      width: 90%;
+      height: 1px;
+      background: rgba(240,192,96,0.3);
+      border-radius: 2px;
+      margin-top: 10px;
+    }
+
+    /* SOCIAL PROOF */
+    .social-proof {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 1.75rem;
+      font-size: 14px;
+      color: var(--text-sub);
+    }
+    .avatars {
+      display: flex;
+    }
+    .av {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: 2px solid var(--bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 600;
+      margin-left: -7px;
+    }
+    .av:first-child { margin-left: 0; }
+
+    /* BENEFITS */
+    .benefits {
+      list-style: none;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--white);
+      margin-bottom: 1.75rem;
+    }
+    .benefits li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+      line-height: 1.55;
+    }
+    .benefits li:last-child { border-bottom: none; }
+    .check {
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      background: var(--blue);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+    }
+    .check svg { width: 11px; height: 11px; }
+    .benefits strong { color: var(--text); font-weight: 600; }
+
+    /* FORM */
+    .form-box {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.75rem 1.5rem;
+    }
+    .form-title {
+      font-size: 16px;
+      font-weight: 600;
+      text-align: center;
+      margin-bottom: 1.25rem;
+      color: var(--text);
+    }
+    .form-group { margin-bottom: 12px; }
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-sub);
+      margin-bottom: 5px;
+    }
+    input[type="text"],
+    input[type="email"] {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 15px;
+      font-family: inherit;
+      color: var(--text);
+      background: var(--white);
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    input:focus { border-color: var(--blue); }
+    input::placeholder { color: var(--text-muted); }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 14px;
+      background: var(--blue);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      text-align: center;
+      transition: background 0.15s, transform 0.1s;
+      margin-top: 4px;
+      letter-spacing: 0.2px;
+    }
+    .btn:hover { background: var(--blue-dark); }
+    .btn:active { transform: scale(0.99); }
+
+    .privacy {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 10px;
+    }
+    .privacy svg { flex-shrink: 0; }
+
+    /* FOOTER */
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2.5rem;
+    }
+
+    @media (max-width: 480px) {
+      .container { padding: 1.5rem 1rem 2.5rem; }
+      .form-box { padding: 1.25rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">Phạm Việt Cường • Tài Chính Cá Nhân</div>
+
+  <div class="container">
+
+    <div class="center">
+      <div class="badge">
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v13m0-13V6a4 4 0 00-4-4H5.45a2 2 0 00-1.41.59l-.28.27A2 2 0 004 4.27V6a4 4 0 004 4h4zm0 0V6a4 4 0 014-4h2.55a2 2 0 011.41.59l.28.27A2 2 0 0020 4.27V6a4 4 0 01-4 4h-4z"/></svg>
+        Ebook miễn phí — nhận ngay qua email
+      </div>
+    </div>
+
+    <h1>100 Thói Quen<br><span>Tiết Kiệm Hiệu Quả</span></h1>
+
+    <p class="subheadline">
+      Bộ sưu tập từ 7 năm làm việc tại Vietcombank và nghiên cứu tài chính cá nhân —<br>
+      giúp bạn tiết kiệm nhiều hơn mà <strong>không cần thắt lưng buộc bụng.</strong>
+    </p>
+
+    <div class="book-wrap">
+      <div class="book">
+        <div class="book-spine"></div>
+        <div class="book-accent"></div>
+        <div class="book-icon">🐷</div>
+        <div class="book-number">100</div>
+        <div class="book-title">Thói Quen<br>Tiết Kiệm<br>Hiệu Quả</div>
+        <div class="book-accent-bottom"></div>
+        <div class="book-author">Phạm Việt Cường</div>
+      </div>
+    </div>
+
+    <div class="social-proof">
+      <div class="avatars">
+        <div class="av" style="background:#dbeafe;color:#1e40af;">T</div>
+        <div class="av" style="background:#dcfce7;color:#166534;">H</div>
+        <div class="av" style="background:#fef9c3;color:#854d0e;">M</div>
+        <div class="av" style="background:#fce7f3;color:#9d174d;">L</div>
+        <div class="av" style="background:#ede9fe;color:#5b21b6;">A</div>
+      </div>
+      <span>Hơn <strong>1.200 người</strong> đã tải về</span>
+    </div>
+
+    <ul class="benefits">
+      <li>
+        <span class="check">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </span>
+        <span><strong>100 thói quen</strong> chia theo từng nhóm: chi tiêu hàng ngày, mua sắm, ăn uống, hoá đơn cố định — áp dụng được ngay từ ngày mai</span>
+      </li>
+      <li>
+        <span class="check">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </span>
+        <span><strong>Góc nhìn từ ngân hàng</strong> — những điều ít ai nói về lãi suất, phí ẩn, và cách giữ tiền đúng chỗ để tiền sinh ra tiền</span>
+      </li>
+      <li>
+        <span class="check">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </span>
+        <span><strong>Phù hợp với mức lương 10–20 triệu</strong> — không cần thu nhập cao, không đòi bạn hi sinh mọi niềm vui cuộc sống</span>
+      </li>
+      <li>
+        <span class="check">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </span>
+        <span><strong>Checklist thực hành kèm theo</strong> — đánh dấu từng thói quen đã làm được, theo dõi tiến độ mỗi tháng</span>
+      </li>
+    </ul>
+
+    <div class="form-box">
+      <p class="form-title">Nhận ebook miễn phí ngay hôm nay</p>
+
+      <form onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <label for="name">Họ và tên</label>
+          <input type="text" id="name" name="name" placeholder="Nguyễn Văn A" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Địa chỉ email</label>
+          <input type="email" id="email" name="email" placeholder="email@example.com" required />
+        </div>
+        <button type="submit" class="btn">GỬI EBOOK CHO TÔI →</button>
+      </form>
+
+      <p class="privacy">
+        <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+        Thông tin của bạn được bảo mật tuyệt đối. Không spam.
+      </p>
+    </div>
+
+  </div>
+
+  <div class="footer">
+    © 2025 Phạm Việt Cường — Tài Chính Cá Nhân
+  </div>
+
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      const btn = e.target.querySelector('.btn');
+      btn.textContent = 'Đang gửi...';
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.textContent = '✓ Đã gửi! Kiểm tra email của bạn';
+        btn.style.background = '#16a34a';
+      }, 1000);
+    }
+  </script>
+
+</body>
+</html>
